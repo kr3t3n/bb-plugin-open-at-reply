@@ -30,6 +30,10 @@
   },
   "homepage": "https://github.com/kr3t3n/bb-plugin-open-at-reply#readme",
   "private": true,
+  "overrides": {
+    "cross-spawn": "^7.1.2",
+    "hono": "^4.13.26"
+  },
   "scripts": {
     "build": "bb plugin build",
     "test": "node --test src/*.test.ts",
